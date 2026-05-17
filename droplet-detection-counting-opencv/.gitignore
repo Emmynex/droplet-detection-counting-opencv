@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large/input video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+# Generated outputs
+outputs/*.mp4
+outputs/*.avi
+outputs/*.csv
+outputs/*.json
+outputs/*.png
+outputs/*.jpg
+outputs/*.jpeg
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
